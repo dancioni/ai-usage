@@ -1,9 +1,9 @@
 {
- "at": "2026-12-28T17:58:33.443816Z",
+ "at": "2026-12-28T18:08:36.256199Z",
  "claude": {
   "five_hour": {
    "used": 0,
-   "resets_at": "2026-12-28T18:00:00+00:00"
+   "resets_at": null
   },
   "weekly": {
    "used": 1.0,
@@ -13,11 +13,11 @@
  "codex": {
   "five_hour": {
    "used": 0,
-   "resets_at": "2026-12-28T22:58:34Z"
+   "resets_at": "2026-12-28T23:08:37Z"
   },
   "weekly": {
    "used": 0,
-   "resets_at": "2027-01-04T17:58:34Z"
+   "resets_at": "2027-01-04T18:08:37Z"
   }
  }
 }
